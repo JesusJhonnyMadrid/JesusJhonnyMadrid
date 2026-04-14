@@ -15,4 +15,4 @@ Feel free to reach out! I’m always open to collaboration and new ideas.
 
 🌐 My Website
 💼 LinkedIn
-📫 Email: your-email@example.com
+📫 Email: jesusmadriddev@gmail.com
