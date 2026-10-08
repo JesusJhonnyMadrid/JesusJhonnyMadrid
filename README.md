@@ -4,7 +4,7 @@ I couldn’t stay away from it for long, so here I am again, creating projects a
 
 🚀 About Me
 🧑‍💻 Web Developer | Tech Enthusiast
-💻 learning kotlin in depth
+💻 learning java in depth
 🔍 Always curious and eager to learn new things
 💡 Building projects that come my mind, driven by creativity and innovation
 🔧 Technologies & Tools
